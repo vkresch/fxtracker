@@ -21,6 +21,8 @@ async def fetch_fx_data(url: str):
 async def get_rates(start: str, end: str):
     # TODO: Use f"https://api.frankfurter.dev/v1/{start}..{end}?from=EUR&to=USD"
     range_url = f"https://api.frankfurter.dev/{start}..{end}?from=EUR&to=USD"
+
+    # TODO: Use "https://api.frankfurter.dev/v1/latest?from=EUR&to=USD"
     latest_url = "https://api.frankfurter.dev/latest?from=EUR&to=USD"
     
     # Tier 1: Try the specific range
