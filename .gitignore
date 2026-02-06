@@ -1,0 +1,6 @@
+.venv/
+
+# Skill tests encoded and decoded with ROT13 ignored for version control
+# so that other candidates have a chance :)
+skill_test.txt
+skill_test_decoded.txt
